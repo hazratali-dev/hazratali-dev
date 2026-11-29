@@ -8,7 +8,7 @@ I'm a frontend developer who works mostly in Shopify. For 1.4 years at **Softven
 
 I've also learned **React** and **TypeScript**, and I trained in Laravel and React at IsDB-BISEW.
 
-<sub>Dhaka, Bangladesh &nbsp;·&nbsp; Diploma in Engineering (Computer Science) &nbsp;·&nbsp; Bengali &amp; English</sub>
+<p align="center"><sub>Dhaka, Bangladesh &nbsp;·&nbsp; Diploma in Engineering (Computer Science) &nbsp;·&nbsp; Bengali &amp; English</sub></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/strip-services-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/strip-services-light.svg"><img alt="02 What I do" src="./assets/strip-services-light.svg" width="100%"></picture></p>
 
